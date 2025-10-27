@@ -1,9 +1,12 @@
-<h1 align="center">Hi 👋, I'm Shourav Singh</h1>
-<h3 align="center">I’m a passionate and motivated fresher web developer dedicated to turning ideas into real projects through code. I have a strong foundation in front-end development and am continuously learning to become a full-stack developer. I’m ready for internships or entry-level web development roles to gain hands-on experience and grow professionally. I see every project as an opportunity to learn, solve problems, and create meaningful digital solutions. My long-term goal is to master full-stack development and then expand into app development, building creative and functional digital experiences that leave a lasting impact.</h3>
+# 🏄‍♂️ Shourav Singha
 
-- 🌱 I’m currently learning **in programing hero**
+**`Digital Craftsman (Developer/Creator)`**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1Vzg_6UFCgDAT8j4Gp_bu_cWiytAUQ80n/view?usp=sharing](https://drive.google.com/file/d/1Vzg_6UFCgDAT8j4Gp_bu_cWiytAUQ80n/view?usp=sharing)
+I’m a passionate and motivated fresher web developer dedicated to turning ideas into real projects through code. I have a strong foundation in front-end development and am continuously learning to become a full-stack developer. I’m ready for internships or entry-level web development roles to gain hands-on experience and grow professionally. I see every project as an opportunity to learn, solve problems, and create meaningful digital solutions. My long-term goal is to master full-stack development and then expand into app development, building creative and functional digital experiences that leave a lasting impact.
+
+🌱 I’m currently learning **in programing hero**
+
+📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1Vzg_6UFCgDAT8j4Gp_bu_cWiytAUQ80n/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
