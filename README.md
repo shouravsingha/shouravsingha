@@ -6,7 +6,7 @@ I’m a passionate and motivated fresher web developer dedicated to turning idea
 
 🌱 I’m currently learning **in programing hero**
 
-📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1Vzg_6UFCgDAT8j4Gp_bu_cWiytAUQ80n/view?usp=sharing)
+📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1FNjrXMYWttO4J6AVczS_zdqiVoOws3Xh/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
