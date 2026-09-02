@@ -4,7 +4,7 @@
 
 I’m a passionate and motivated fresher web developer dedicated to turning ideas into real projects through code. I have a strong foundation in front-end development and i am continuously learning to become a full-stack developer. I’m ready for internships or entry-level web development roles to gain hands-on experience and grow professionally. I see every project as an opportunity to learn, solve problems, and create meaningful digital solutions. My long-term goal is to master full-stack development and then expand into app development, building creative and functional digital experiences that leave a lasting impact.
 
-🌱 [Visit My Protfolio](https://my-protfolio-eight-liart.vercel.app/)
+🌱 [Visit My Portfolio](https://my-protfolio-eight-liart.vercel.app/)
 
 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1FNjrXMYWttO4J6AVczS_zdqiVoOws3Xh/view?usp=sharing)
 
