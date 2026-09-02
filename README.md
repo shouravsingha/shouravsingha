@@ -6,7 +6,7 @@ I’m a passionate and motivated fresher web developer dedicated to turning idea
 
 🌱 [Visit My Portfolio](https://my-protfolio-eight-liart.vercel.app/)
 
-📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1FNjrXMYWttO4J6AVczS_zdqiVoOws3Xh/view?usp=sharing)
+📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1ORODhPFPvgKJWRfaUjSStiYkYNgsqfrV/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
